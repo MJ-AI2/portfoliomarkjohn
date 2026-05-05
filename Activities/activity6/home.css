@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)),
+    url('https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 50px;
+    color: #e10600;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.hero-content button {
+    background-color: #e10600;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.hero-content button:hover {
+    background-color: #b30000;
+}
+
+.featured {
+    padding: 40px 20px;
+    background-color: rgba(20, 20, 20, 0.95);
+    text-align: center;
+}
+
+.featured h2 {
+    margin-bottom: 30px;
+    color: #e10600;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.featured-card {
+    background: #111;
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.featured-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 15px rgba(225, 6, 0, 0.5);
+}
+
+.featured-card img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.featured-card h3 {
+    text-transform: uppercase;
+}
+.featured h2 {
+    color: #e10600;
+    margin-bottom: 30px;
+}
+
+.featured-card {
+    position: relative;
+    background: #111;
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.featured-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(225, 6, 0, 0.6);
+}
+
+.badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #e10600;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #aaa;
+    font-size: 14px;
+}
+
+.promo-price {
+    color: #e10600;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.featured-card button {
+    background-color: #e10600;
+    border: none;
+    padding: 10px 18px;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.featured-card button:hover {
+    background-color: #b30000;
+}

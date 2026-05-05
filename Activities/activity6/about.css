@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: white;
+    padding: 30px;
+    background: transparent;
+}
+
+.about-section h1 {
+    text-align: center;
+    color: #e10600;
+    margin-bottom: 30px;
+}
+
+.owner-container {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    background: #111;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.owner-img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.owner-text h2 {
+    color: #e10600;
+    margin-bottom: 10px;
+}
+
+.map-section {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.map-section h2 {
+    color: #e10600;
+    margin-bottom: 20px;
+}
+
+.location-text {
+    margin-top: 10px;
+}
+
+.inquiry-section {
+    margin-top: 40px;
+}
+
+.inquiry-section h2 {
+    color: #e10600;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+form {
+    background: #111;
+    padding: 25px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+button {
+    background-color: #e10600;
+    border: none;
+    padding: 12px;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #b30000;
+}
